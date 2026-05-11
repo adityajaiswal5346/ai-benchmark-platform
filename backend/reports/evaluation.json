@@ -1,0 +1,10 @@
+[
+    {
+        "model": "small",
+        "accuracy": 0.37
+    },
+    {
+        "model": "medium",
+        "accuracy": 0.41
+    }
+]

@@ -1,0 +1,50 @@
+[
+    {
+        "model": "small",
+        "prompt": "Explain machine learning",
+        "avg_latency": 1.25,
+        "tokens_per_sec": 63.18,
+        "ram_used": 13.3,
+        "throughput_time_5_users": 0.74
+    },
+    {
+        "model": "small",
+        "prompt": "What is artificial intelligence?",
+        "avg_latency": 1.87,
+        "tokens_per_sec": 56.21,
+        "ram_used": 13.32,
+        "throughput_time_5_users": 8.13
+    },
+    {
+        "model": "small",
+        "prompt": "Explain deep learning simply",
+        "avg_latency": 1.85,
+        "tokens_per_sec": 56.68,
+        "ram_used": 13.2,
+        "throughput_time_5_users": 7.88
+    },
+    {
+        "model": "medium",
+        "prompt": "Explain machine learning",
+        "avg_latency": 4.77,
+        "tokens_per_sec": 27.46,
+        "ram_used": 13.94,
+        "throughput_time_5_users": 12.7
+    },
+    {
+        "model": "medium",
+        "prompt": "What is artificial intelligence?",
+        "avg_latency": 3.32,
+        "tokens_per_sec": 31.75,
+        "ram_used": 13.98,
+        "throughput_time_5_users": 16.59
+    },
+    {
+        "model": "medium",
+        "prompt": "Explain deep learning simply",
+        "avg_latency": 4.77,
+        "tokens_per_sec": 21.99,
+        "ram_used": 13.82,
+        "throughput_time_5_users": 16.79
+    }
+]

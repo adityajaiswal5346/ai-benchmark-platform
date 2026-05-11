@@ -1,0 +1,17 @@
+[
+  {
+    "type": "factual",
+    "prompt": "What is the capital of India?",
+    "expected": "Delhi"
+  },
+  {
+    "type": "definition",
+    "prompt": "Explain machine learning simply",
+    "expected": "Machine learning is a method where computers learn from data"
+  },
+  {
+    "type": "definition",
+    "prompt": "What is artificial intelligence?",
+    "expected": "Artificial intelligence is the simulation of human intelligence"
+  }
+]

@@ -1,0 +1,20 @@
+[
+    {
+        "model": "small",
+        "avg_latency": 1.66,
+        "avg_tokens_per_sec": 58.69,
+        "avg_throughput_time": 5.58,
+        "avg_ram_usage": 13.27,
+        "accuracy": 0.37,
+        "recommendation": "Best for real-time applications"
+    },
+    {
+        "model": "medium",
+        "avg_latency": 4.29,
+        "avg_tokens_per_sec": 27.07,
+        "avg_throughput_time": 15.36,
+        "avg_ram_usage": 13.91,
+        "accuracy": 0.41,
+        "recommendation": "Best for quality-focused tasks"
+    }
+]
